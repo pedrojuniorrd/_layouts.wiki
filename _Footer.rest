@@ -1,0 +1,4 @@
+![%2f %2f %2fteste](https://github.com/user-attachments/assets/3a325eb0-1c4d-4893-b654-9f6181122b6c)
+![xss_poc1](https://github.com/user-attachments/assets/6275d90f-cc5f-4251-b7e5-4734c2667bae)
+![payload1 pdf - Copia](https://github.com/user-attachments/assets/f7fbc527-cc60-48ef-9600-555fc5d0b9d8)
+* `_**![alt](url)**_`
